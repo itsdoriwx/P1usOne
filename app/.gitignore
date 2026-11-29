@@ -1,0 +1,6 @@
+node_modules
+dist
+sheets
+.vercel
+
+.DS_Store
